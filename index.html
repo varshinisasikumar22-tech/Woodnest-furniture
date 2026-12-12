@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>WoodNest Furniture | Beautiful Living</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f5ef;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      header {
+        background: #ffffff;
+        padding: 20px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .logo {
+        color: #76543c;
+        font-size: 28px;
+        font-weight: bold;
+      }
+
+      nav ul {
+        display: flex;
+        gap: 25px;
+        list-style: none;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+      }
+
+      nav a:hover {
+        color: #a4774e;
+      }
+
+      .hero {
+        min-height: 500px;
+        padding: 120px 8%;
+        display: flex;
+        align-items: center;
+        background: linear-gradient(90deg, #e9dfd0, #f5eee4);
+      }
+
+      .hero-content {
+        max-width: 600px;
+      }
+
+      .hero h1 {
+        font-size: 48px;
+        color: #493728;
+        line-height: 1.2;
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        font-size: 18px;
+        margin-bottom: 30px;
+      }
+
+      .btn {
+        display: inline-block;
+        background: #76543c;
+        color: white;
+        padding: 13px 28px;
+        border-radius: 5px;
+        text-decoration: none;
+      }
+
+      .btn:hover {
+        background: #493728;
+      }
+
+      .section {
+        padding: 80px 8%;
+        text-align: center;
+      }
+
+      .section h2 {
+        font-size: 34px;
+        color: #493728;
+        margin-bottom: 15px;
+      }
+
+      .section-description {
+        margin-bottom: 40px;
+        color: #777;
+      }
+
+      .room-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+      }
+
+      .room-card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        padding-bottom: 25px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      }
+
+      .room-card img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+      }
+
+      .room-card h3 {
+        color: #76543c;
+        margin: 18px 0 8px;
+      }
+
+      .room-card p {
+        padding: 0 15px;
+        color: #777;
+      }
+
+      .contact {
+        background: #eee5d9;
+      }
+
+      .contact-form {
+        max-width: 550px;
+        margin: auto;
+        text-align: left;
+      }
+
+      .contact-form label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        width: 100%;
+        padding: 13px;
+        margin-top: 7px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 15px;
+      }
+
+      .contact-form textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      .contact-form button {
+        margin-top: 20px;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      footer {
+        background: #30271f;
+        color: white;
+        padding: 25px;
+        text-align: center;
+      }
+
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          gap: 15px;
+        }
+
+        nav ul {
+          gap: 15px;
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        .hero {
+          padding: 80px 7%;
+          min-height: 400px;
+        }
+
+        .hero h1 {
+          font-size: 34px;
+        }
+
+        .room-container {
+          grid-template-columns: 1fr;
+        }
+
+        .section {
+          padding: 55px 6%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">WoodNest.</div>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#catalogue">Furniture</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- SECTION 1: HOME -->
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <h1>Make Your Home Beautiful</h1>
+
+          <p>
+            Discover elegant and comfortable furniture designed to make your
+            home special.
+          </p>
+
+          <a href="#catalogue" class="btn"> Explore Collection </a>
+        </div>
+      </section>
+
+      <!-- SECTION 2: FURNITURE CATALOGUE -->
+      <section class="section" id="catalogue">
+        <h2>Explore Our Furniture</h2>
+
+        <p class="section-description">
+          Beautiful furniture for every room in your home.
+        </p>
+
+        <div class="room-container">
+          <article class="room-card">
+            <img
+              src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700"
+              alt="Modern living room sofa"
+            />
+
+            <h3>Living Room</h3>
+
+            <p>Comfortable sofas, chairs and coffee tables.</p>
+          </article>
+
+          <article class="room-card">
+            <img
+              src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700"
+              alt="Elegant bedroom furniture"
+            />
+
+            <h3>Bedroom</h3>
+
+            <p>Beautiful beds, wardrobes and bedside tables.</p>
+          </article>
+
+          <article class="room-card">
+            <img
+              src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=700"
+              alt="Modern dining room furniture"
+            />
+
+            <h3>Dining Room</h3>
+
+            <p>Stylish dining tables and comfortable chairs.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 3: CONTACT -->
+      <section class="section contact" id="contact">
+        <h2>Get In Touch</h2>
+
+        <p class="section-description">Have questions? Send us an enquiry.</p>
+
+        <form class="contact-form" id="enquiryForm">
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            required
+          />
+
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+
+          <label for="phone">Phone Number</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Enter your phone number"
+            pattern="[0-9]{10}"
+            title="Enter a 10-digit phone number"
+            required
+          />
+
+          <label for="message">Your Message</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Write your enquiry"
+            required
+          ></textarea>
+
+          <button type="submit" class="btn">Send Enquiry</button>
+
+          <p id="formMessage" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 WoodNest Furniture. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
